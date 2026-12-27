@@ -1,0 +1,25 @@
+name: V6 isolated browser acceptance
+on:
+  push:
+    branches: [dev/v6-chapter-first]
+    paths: ['v6/**', 'data/v6/**', '.github/workflows/v6-browser-acceptance.yml']
+permissions:
+  contents: read
+jobs:
+  chromium:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          node v6/tests/engine.test.mjs
+          node v6/tests/ui-logic.test.mjs
+          node --check v6/app.mjs
+          node --check v6/sw.js
+      - run: |
+          npm install --prefix /tmp/v6-browser playwright@1.51.1
+          /tmp/v6-browser/node_modules/.bin/playwright install --with-deps chromium
+      - run: |
+          python -m http.server 8765 > /tmp/v6-http.log 2>&1 &
+          for n in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/v6/ >/dev/null && break; sleep 1; done
+          NODE_PATH=/tmp/v6-browser/node_modules node v6/tests/browser.cjs

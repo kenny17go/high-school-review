@@ -54,8 +54,8 @@ export function buildBank(exams,candidates=[],reviewed=[],approved=[]){
  if(all.length!==lookup.size)throw Error('Duplicate ids');
  return Object.freeze({questions:Object.freeze(all),byId:lookup,exams});
 }
-export function filterBank(bank,{variants:vs=[],year='',books=[],chapters=[],units=[],onlyTagged=false,onlyExplained=false,onlyWrong=false,onlyDue=false,onlyStarred=false}={},progress={},now=Date.now()){
- return bank.questions.filter(q=>(!vs.length||vs.includes(q.variant))&&(!year||q.year===Number(year))&&(!books.length||books.includes(q.tags?.book))&&(!chapters.length||chapters.includes(q.tags?.chapter))&&(!units.length||q.tags?.units?.some(x=>units.includes(x)))&&(!onlyTagged||q.tags)&&(!onlyExplained||q.explanation)&&(!onlyWrong||progress[q.id]?.last==='wrong')&&(!onlyDue||(progress[q.id]?.due!=null&&progress[q.id].due<=now))&&(!onlyStarred||progress[q.id]?.starred));
+export function filterBank(bank,{variants:vs=[],year='',books=[],chapters=[],units=[],onlyTagged=false,onlyInline=false,onlyExplained=false,onlyWrong=false,onlyDue=false,onlyStarred=false}={},progress={},now=Date.now()){
+ return bank.questions.filter(q=>(!vs.length||vs.includes(q.variant))&&(!year||q.year===Number(year))&&(!books.length||books.includes(q.tags?.book))&&(!chapters.length||chapters.includes(q.tags?.chapter))&&(!units.length||q.tags?.units?.some(x=>units.includes(x)))&&(!onlyTagged||q.tags)&&(!onlyInline||q.contentMode==='inline_verified')&&(!onlyExplained||q.explanation)&&(!onlyWrong||progress[q.id]?.last==='wrong')&&(!onlyDue||(progress[q.id]?.due!=null&&progress[q.id].due<=now))&&(!onlyStarred||progress[q.id]?.starred));
 }
 export function makeQuiz(questions,n,random=Math.random){
  const list=[...new Map(questions.map(q=>[q.id,q])).values()];
