@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {buildBank,filterBank,matches,makeQuiz,record,stats,loadProgress,saveProgress,storageKey} from '../engine.mjs';
+import {reviewed} from '../data/reviewed.mjs';
+const read=p=>JSON.parse(fs.readFileSync(new URL(p,import.meta.url)));
+const exams=read('../../data/v6/official-sources.json'),candidates=read('../../data/v6/phase008-candidate-tags.json');
+const bank=buildBank(exams,candidates,reviewed);
+assert.equal(exams.length,17);assert.equal(bank.questions.length,321);assert.equal(bank.byId.size,321);
+for(const [v,n] of [['A',100],['B',100],['甲',85],['乙',36]])assert.equal(filterBank(bank,{variants:[v]}).length,n);
+assert.equal(bank.questions.filter(q=>q.answer.kind==='manual').length,53);
+assert.equal(bank.questions.filter(q=>q.explanation).length,16);
+assert.equal(bank.questions.filter(q=>q.tags).length,22);
+assert.equal(bank.questions.filter(q=>q.contentMode==='official_link').length,321);
+for(const q of bank.questions){if(q.answer.kind==='choices')assert(matches(q.answer,q.answer.choices));if(q.answer.kind==='cells')assert(matches(q.answer,q.answer.cells));if(q.answer.kind==='manual')assert.equal(matches(q.answer,[]),null)}
+assert.equal(matches({kind:'choices',choices:[3,4]},[4,3]),true);assert.equal(matches({kind:'choices',choices:[3,4]},[3]),false);assert.equal(matches({kind:'choices',choices:[3]},[3,3]),false);
+assert(matches({kind:'cells',cells:['－','2']},['-','２']));assert(!matches({kind:'cells',cells:['2','3']},['2']));
+assert.equal(filterBank(bank,{units:['不存在']}).length,0);
+const selected=filterBank(bank,{chapters:['排列組合']});assert(selected.length>=3);assert.equal(new Set(selected.map(q=>q.id)).size,selected.length);
+assert.equal(makeQuiz([...selected,...selected],99).length,selected.length);
+assert.throws(()=>buildBank(exams,candidates,[{...reviewed[0],expected:[1]}]),/mismatch/);
+const q=bank.questions[0];let p=record({},q.id,'wrong',0);assert.equal(filterBank(bank,{onlyWrong:true},p).length,1);assert.equal(filterBank(bank,{onlyDue:true},p,86400000).length,1);
+p=record(p,q.id,'correct',0);assert.equal(stats(bank,p).correct,1);assert.equal(filterBank(bank,{onlyWrong:true},p).length,0);p=record(p,q.id,'correct',0);assert.equal(p[q.id].due,3*86400000);
+let storage=new Map([['v42_key','keep']]);const fake={getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)};assert(saveProgress(fake,p));assert.deepEqual(loadProgress(fake),p);assert.equal(storage.get('v42_key'),'keep');assert(storage.has(storageKey));
+console.log('PASS: 321 unique IDs, 17 exams, 268 objective / 53 manual, 16 independent answer-checked drafts, 22 candidate tags; filtering, answer logic, quiz, SRS, storage isolation');
+// Synthetic fixture only, not published content.
+const proof={status:'verified',reviewer:'test',evidence:'test fixture'},right={status:'owned',evidence:'test fixture'};
+const sample={id:q.id,prompt:'synthetic test',rights:right,audit:proof,answer:q.answer,choiceMode:'single',options:['a','b','c','d','e'],assets:[],classification:{...proof,book:'test',chapter:'test',units:['test']},explanation:{rights:right,audit:proof,concept:'test',hint:'test',steps:['test'],mistake:'test'}};
+assert.equal(buildBank(exams,[],[],[sample]).byId.get(q.id).contentMode,'inline_verified');
+assert.throws(()=>buildBank(exams,[],[],[{...sample,rights:{status:'pending'}}]),/rights/);
+assert.throws(()=>buildBank(exams,[],[],[{...sample,answer:{kind:'choices',choices:[1]}}]),/mismatch/);
+assert.throws(()=>buildBank(exams,[],[],[{...sample,assets:[{src:'https://other.example/image',alt:'test',rights:right}]}]),/asset/);
+assert.throws(()=>buildBank(exams,[],[],[{...sample,group:{id:'g',prompt:'test',rights:{status:'pending'},audit:proof,assets:[]}}]),/Group/);
+console.log('PASS approved-content gate (synthetic only): rights, official answer, assets, shared group and explanation review');

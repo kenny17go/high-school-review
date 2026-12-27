@@ -1,3 +1,12 @@
+## 2026-12-27 V6 獨立重建（IN PROGRESS）
+
+- 使用者最新方向：V6 不再以 V5 題庫、舊詳解、資料格式或 UI 為基礎，V5 根目錄及資料保持不變。
+- 新增獨立 `v6/` 靜態前端、統一資料引擎、321 官方題號/17卷、268客觀答案核對/53人工、16獨立解法草稿、22候選分類、單元篩選/組卷/個人進度/收藏/錯題/間隔複習、獨立本機儲存、權利及內容審核閘門。未獲第三方內容授權，321題目前僅官方連結，完整內嵌0題；不冒充已完成。
+- Tests: `node v6/tests/engine.test.mjs`、`node v6/tests/ui-logic.test.mjs` PASS；Chromium 真正 executable 缺失，真實瀏覽器與離線驗收待執行。所有 V5 runtime、version.json、Supabase 不改、不部署。
+- Next: 首份整卷授權/獨立內容核對 → approved-content → 視覺及公式、圖表、題組、課綱分類與實機驗收 → 批次17卷。詳見 v6/README.md。
+
+---
+
 ## 2026-12-27 V6 Phase 01–03 (IN PROGRESS)
 
 - Created development branch from V5 main; 17 CEEC source sets, 321-row register, 90 V5 objective answers and 9 Phase00.8 sample objective keys matched; 53 manual rubric checks pending. No full question audit or runtime integration yet.
