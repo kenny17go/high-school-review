@@ -32,3 +32,5 @@ node v6/tests/browser.cjs
 - `node v6/scripts/build-beta.mjs` 是 Cloudflare Pages 的隔離建置候選命令，輸出 `v6-dist`；至少8題、四科皆有完整原題，涵蓋單/多選、選填、非選、圖資與題組，且逐題通過權利、內容、分類及答案驗證。門檻是本次工程驗收的最低代表性要求，不是321題完成標準。未達門檻直接失敗，不產生部署資產。
 - 只有實際 Chromium 驗收成功後才可人工建立獨立免費 Beta 專案（noindex header + robots + HTML meta），不觸及 V5 與 Supabase。不可用索引或數學條件改寫代替已授權原題。
 - 0 題完整內嵌；目前未達部署條件，無 Beta URL。
+
+真實 Chromium 後續驗收已通過：GitHub Actions run 52120561870（Ubuntu 24.04／Chromium 134）。具體範圍與仍未完成項目見 `ACCEPTANCE.md`。這不改變完整原題為0，也不解除發布閘門。
