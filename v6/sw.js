@@ -1,4 +1,4 @@
-const CACHE='high-school-review-v6-preview-3';
+const CACHE='high-school-review-v6-preview-4';
 const paths=['./','./index.html','./style.css','./app.mjs','./engine.mjs','./data/reviewed.mjs','./data/approved-content.json','./manifest.webmanifest','./icon.svg','../data/v6/official-sources.json','../data/v6/phase008-candidate-tags.json'];
 const urls=new Set(paths.map(p=>new URL(p,self.location).href));
 const assetRoot=new URL('./assets/',self.location).href;

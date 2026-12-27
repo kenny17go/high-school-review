@@ -13,6 +13,8 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           node v6/tests/engine.test.mjs
+          node v6/tests/content.test.mjs
+          node v6/scripts/build-beta.mjs
           node v6/tests/ui-logic.test.mjs
           node --check v6/app.mjs
           node --check v6/sw.js
@@ -20,6 +22,6 @@ jobs:
           npm install --prefix /tmp/v6-browser playwright@1.51.1
           /tmp/v6-browser/node_modules/.bin/playwright install --with-deps chromium
       - run: |
-          python -m http.server 8765 > /tmp/v6-http.log 2>&1 &
+          python -m http.server 8765 --directory v6-dist > /tmp/v6-http.log 2>&1 &
           for n in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/v6/ >/dev/null && break; sleep 1; done
           NODE_PATH=/tmp/v6-browser/node_modules node v6/tests/browser.cjs

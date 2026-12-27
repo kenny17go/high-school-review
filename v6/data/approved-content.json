@@ -1,1 +1,895 @@
-[]
+[
+  {
+    "id": "ceec-gsat-114-A-q01",
+    "representation": "official_math_reexpression",
+    "rights": {
+      "status": "owned",
+      "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+    },
+    "audit": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "ceec-gsat-114-A 官方 PDF 第2頁；逐項核對條件與最終答案；獨立公式重算。"
+    },
+    "page": 2,
+    "prompt": "一袋球依顏色和編號分類：藍色1號2顆、2號3顆；綠色1號4顆、2號 k 顆。均勻隨機取一球，事件「藍色」與「1號」獨立。求 k。",
+    "answer": {
+      "kind": "choices",
+      "choices": [
+        5
+      ]
+    },
+    "classification": {
+      "book": "高二（數A）",
+      "chapter": "機率",
+      "units": [
+        "獨立事件",
+        "列聯表"
+      ],
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "依108課綱學習內容主題配對；年級/類組，不聲稱特定出版社冊次；AI分類。"
+    },
+    "assets": [],
+    "explanation": {
+      "rights": {
+        "status": "owned",
+        "evidence": "自行推導與編寫，未複製官方或第三方詳解。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "獨立推導，客觀題與官方最終答案一致；非選題與官方參考結果一致，僅提供人工自我核對。"
+      },
+      "concept": "獨立事件的機率乘法",
+      "hint": "將四格表的總數以 k 表示。",
+      "steps": [
+        "總數 9+k，藍球數5，1號球數6，兩者交集2。",
+        "獨立條件：2/(9+k) = (5/(9+k))×(6/(9+k))。",
+        "約分後 2(9+k)=30，解得 k=6。"
+      ],
+      "mistake": "把獨立誤作互斥，忽略交集有2顆。"
+    },
+    "choiceMode": "single",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  {
+    "id": "ceec-gsat-114-A-q03",
+    "representation": "official_math_reexpression",
+    "rights": {
+      "status": "owned",
+      "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+    },
+    "audit": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "ceec-gsat-114-A 官方 PDF 第2頁；逐項核對條件與最終答案；獨立公式重算。"
+    },
+    "page": 2,
+    "prompt": "音樂會共有12個互不相同的節目，鋼琴5個、小提琴4個、歌唱3個。同類相鄰成一組；歌唱組須位於鋼琴組或小提琴組之後（至少在其中一組之後）。問合法排法數。",
+    "answer": {
+      "kind": "choices",
+      "choices": [
+        4
+      ]
+    },
+    "classification": {
+      "book": "高一（共同必修）",
+      "chapter": "排列組合",
+      "units": [
+        "群組排列",
+        "乘法原理"
+      ],
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "依108課綱學習內容主題配對；年級/類組，不聲稱特定出版社冊次；AI分類。"
+    },
+    "assets": [],
+    "explanation": {
+      "rights": {
+        "status": "owned",
+        "evidence": "自行推導與編寫，未複製官方或第三方詳解。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "獨立推導，客觀題與官方最終答案一致；非選題與官方參考結果一致，僅提供人工自我核對。"
+      },
+      "concept": "群組排列",
+      "hint": "先將三組視作三個物件。",
+      "steps": [
+        "三組共有3!=6種次序。",
+        "歌唱放第一時，後兩組有2種次序，皆不合法；其餘4種合法。",
+        "組內各有5!、4!、3!種排法，相乘得4×5!×4!×3!。"
+      ],
+      "mistake": "將「或」錯作兩組都必須在歌唱之前。"
+    },
+    "choiceMode": "single",
+    "options": [
+      "5!×4!×3!",
+      "2×5!×4!×3!",
+      "3×5!×4!×3!",
+      "4×5!×4!×3!",
+      "6×5!×4!×3!"
+    ]
+  },
+  {
+    "id": "ceec-gsat-114-B-q01",
+    "representation": "official_math_reexpression",
+    "rights": {
+      "status": "owned",
+      "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+    },
+    "audit": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "ceec-gsat-114-B 官方 PDF 第2頁；逐項核對條件與最終答案；獨立公式重算。"
+    },
+    "page": 2,
+    "prompt": "求實數 x 滿足 |x−1|+|x−4|=4 時，有幾個不同的解？",
+    "answer": {
+      "kind": "choices",
+      "choices": [
+        3
+      ]
+    },
+    "classification": {
+      "book": "高一（共同必修）",
+      "chapter": "數與式",
+      "units": [
+        "絕對值",
+        "數線"
+      ],
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "依108課綱學習內容主題配對；年級/類組，不聲稱特定出版社冊次；AI分類。"
+    },
+    "assets": [],
+    "explanation": {
+      "rights": {
+        "status": "owned",
+        "evidence": "自行推導與編寫，未複製官方或第三方詳解。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "獨立推導，客觀題與官方最終答案一致；非選題與官方參考結果一致，僅提供人工自我核對。"
+      },
+      "concept": "距離與絕對值",
+      "hint": "依 x 與1、4的相對位置分段。",
+      "steps": [
+        "1≤x≤4 時左式為3。",
+        "x<1 時左式為5−2x，等於4時 x=1/2。",
+        "x>4 時左式為2x−5，等於4時 x=9/2。",
+        "兩解均落在各自範圍。"
+      ],
+      "mistake": "中間區段的距離總和固定，不可能等於4。"
+    },
+    "choiceMode": "single",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "無限多"
+    ]
+  },
+  {
+    "id": "ceec-gsat-114-B-q06",
+    "representation": "official_math_reexpression",
+    "rights": {
+      "status": "owned",
+      "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+    },
+    "audit": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "ceec-gsat-114-B 官方 PDF 第3頁；逐項核對條件與最終答案；獨立公式重算。"
+    },
+    "page": 3,
+    "prompt": "實數 a,b,c 使 a(x−1)(x−3)+b(x−1)(x−4)+c(x−3)(x−4)≡x²。判斷三係數的大小。",
+    "answer": {
+      "kind": "choices",
+      "choices": [
+        2
+      ]
+    },
+    "classification": {
+      "book": "高一（共同必修）",
+      "chapter": "多項式",
+      "units": [
+        "代入法",
+        "多項式恆等式"
+      ],
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "依108課綱學習內容主題配對；年級/類組，不聲稱特定出版社冊次；AI分類。"
+    },
+    "assets": [],
+    "explanation": {
+      "rights": {
+        "status": "owned",
+        "evidence": "自行推導與編寫，未複製官方或第三方詳解。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "獨立推導，客觀題與官方最終答案一致；非選題與官方參考結果一致，僅提供人工自我核對。"
+      },
+      "concept": "恆等式的特殊值",
+      "hint": "讓兩項同時消失，可免展開。",
+      "steps": [
+        "x=4 時 3a=16，因此 a=16/3。",
+        "x=3 時 −2b=9，因此 b=−9/2。",
+        "x=1 時 6c=1，因此 c=1/6。",
+        "大小為 a>c>b。"
+      ],
+      "mistake": "代入 x=3 時注意 (x−4) 為負。"
+    },
+    "choiceMode": "single",
+    "options": [
+      "a>b>c",
+      "a>c>b",
+      "b>c>a",
+      "c>a>b",
+      "c>b>a"
+    ]
+  },
+  {
+    "id": "ceec-gsat-114-B-q13",
+    "representation": "official_math_reexpression",
+    "rights": {
+      "status": "owned",
+      "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+    },
+    "audit": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "ceec-gsat-114-B 官方 PDF 第5頁；逐項核對條件與最終答案；獨立公式重算。"
+    },
+    "page": 5,
+    "prompt": "有兩處停車場，各自客滿的機率為0.7，兩者獨立。求至少一處未客滿的機率，答案以 0.□□ 填入兩格。",
+    "answer": {
+      "kind": "cells",
+      "cells": [
+        "5",
+        "1"
+      ]
+    },
+    "classification": {
+      "book": "高二（數B）",
+      "chapter": "機率",
+      "units": [
+        "獨立事件",
+        "補事件"
+      ],
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "依108課綱學習內容主題配對；年級/類組，不聲稱特定出版社冊次；AI分類。"
+    },
+    "assets": [],
+    "explanation": {
+      "rights": {
+        "status": "owned",
+        "evidence": "自行推導與編寫，未複製官方或第三方詳解。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "獨立推導，客觀題與官方最終答案一致；非選題與官方參考結果一致，僅提供人工自我核對。"
+      },
+      "concept": "補事件與獨立",
+      "hint": "先算兩處都無空位。",
+      "steps": [
+        "兩地皆客滿的機率為0.7×0.7=0.49。",
+        "至少一處有空位是其補事件，1−0.49=0.51。",
+        "依官方格位填5、1。"
+      ],
+      "mistake": "將「至少一處」錯算為兩處皆有空位。"
+    }
+  },
+  {
+    "id": "ceec-gsat-114-B-q18",
+    "representation": "official_math_reexpression",
+    "rights": {
+      "status": "owned",
+      "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+    },
+    "audit": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "ceec-gsat-114-B 官方 PDF 第7頁；逐項核對條件與最終答案；獨立公式重算。"
+    },
+    "page": 7,
+    "prompt": "UVI 隨高度按指數增加，每多300 m 增為原值的1.04倍。地面紫外線能量400 J/m²，求海拔差4500 m 處的 UVI。",
+    "answer": {
+      "kind": "choices",
+      "choices": [
+        3
+      ]
+    },
+    "classification": {
+      "book": "高二（數B）",
+      "chapter": "指數與對數",
+      "units": [
+        "指數成長",
+        "等比變化"
+      ],
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "依108課綱學習內容主題配對；年級/類組，不聲稱特定出版社冊次；AI分類。"
+    },
+    "assets": [],
+    "explanation": {
+      "rights": {
+        "status": "owned",
+        "evidence": "自行推導與編寫，未複製官方或第三方詳解。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "獨立推導，客觀題與官方最終答案一致；非選題與官方參考結果一致，僅提供人工自我核對。"
+      },
+      "concept": "指數模型",
+      "hint": "先換算地面 UVI 和增加次數。",
+      "steps": [
+        "地面 UVI=400/100=4。",
+        "4500/300=15次，因此每次乘1.04，共乘15次。",
+        "結果為4(1.04)¹⁵。"
+      ],
+      "mistake": "把複利型成長算成每次固定加0.04。"
+    },
+    "choiceMode": "single",
+    "options": [
+      "4(1+0.04×15)",
+      "4(1+0.04¹⁵)",
+      "4(1+0.04)¹⁵",
+      "4×100(1+0.04)¹⁵",
+      "4×100(1+0.04⁴⁵)"
+    ],
+    "group": {
+      "id": "ceec-gsat-114-B-g18-20",
+      "prompt": "紫外線指數記為 UVI；在本題設定中，1 UVI 對應 100 J/m² 的能量。第18～20題共用此背景。",
+      "assets": [],
+      "rights": {
+        "status": "owned",
+        "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "114數B官方試卷 PDF 第7頁，頁面影像確認；只保留背景數學定義。"
+      }
+    }
+  },
+  {
+    "id": "ceec-gsat-114-B-q19",
+    "representation": "official_math_reexpression",
+    "rights": {
+      "status": "owned",
+      "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+    },
+    "audit": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "ceec-gsat-114-B 官方 PDF 第7頁；逐項核對條件與最終答案；獨立公式重算。"
+    },
+    "page": 7,
+    "prompt": "一天日照共12小時。以日出為 x=0，0≤x≤12 時 f(x)=a sin(bx)，a,b>0。白天內部 f(x)>0，日出、日落 f(0)=f(12)=0；且 f(2)=4。求 a、b，寫出推理。",
+    "answer": {
+      "kind": "manual"
+    },
+    "classification": {
+      "book": "高二（數B）",
+      "chapter": "三角函數",
+      "units": [
+        "正弦函數",
+        "振幅",
+        "週期"
+      ],
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "依108課綱學習內容主題配對；年級/類組，不聲稱特定出版社冊次；AI分類。"
+    },
+    "assets": [],
+    "explanation": {
+      "rights": {
+        "status": "owned",
+        "evidence": "自行推導與編寫，未複製官方或第三方詳解。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "獨立推導，客觀題與官方最終答案一致；非選題與官方參考結果一致，僅提供人工自我核對。"
+      },
+      "concept": "正弦模型的振幅及週期",
+      "hint": "日照區間內沒有別的零點，因此12b是第一個正零點。",
+      "steps": [
+        "b>0 且 sin(bx)>0 對0<x<12皆成立，必有12b=π。",
+        "所以 b=π/12。",
+        "代入 x=2：4=a sin(π/6)=a/2，得 a=8。",
+        "自我核對：說明為何12b不取2π等，並寫出代入計算。"
+      ],
+      "mistake": "只由 sin(12b)=0 寫出任意整數倍π，未用正值限制。"
+    },
+    "group": {
+      "id": "ceec-gsat-114-B-g18-20",
+      "prompt": "紫外線指數記為 UVI；在本題設定中，1 UVI 對應 100 J/m² 的能量。第18～20題共用此背景。",
+      "assets": [],
+      "rights": {
+        "status": "owned",
+        "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "114數B官方試卷 PDF 第7頁，頁面影像確認；只保留背景數學定義。"
+      }
+    },
+    "rubricReview": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "官方114數B非選參考答案及評分原則 PDF；第19、20題滿分須正確建立關係式且推導至正確結果，部分正確酌給分。此處不複製評分原文、不自動給分。"
+    }
+  },
+  {
+    "id": "ceec-gsat-114-B-q20",
+    "representation": "official_math_reexpression",
+    "rights": {
+      "status": "owned",
+      "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+    },
+    "audit": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "ceec-gsat-114-B 官方 PDF 第7頁；逐項核對條件與最終答案；獨立公式重算。"
+    },
+    "page": 7,
+    "prompt": "第19題的模型為 f(x)=a sin(bx)，a,b>0；0<x<12 時 f(x)>0，f(0)=f(12)=0，f(2)=4。日出 t 小時後的 UVI 介於 4√2 與 4√3 之間（包括端點）。求所有符合條件的 t 範圍，寫出推理。",
+    "answer": {
+      "kind": "manual"
+    },
+    "classification": {
+      "book": "高二（數B）",
+      "chapter": "三角函數",
+      "units": [
+        "三角不等式",
+        "正弦對稱"
+      ],
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "依108課綱學習內容主題配對；年級/類組，不聲稱特定出版社冊次；AI分類。"
+    },
+    "assets": [],
+    "explanation": {
+      "rights": {
+        "status": "owned",
+        "evidence": "自行推導與編寫，未複製官方或第三方詳解。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "獨立推導，客觀題與官方最終答案一致；非選題與官方參考結果一致，僅提供人工自我核對。"
+      },
+      "concept": "正弦不等式",
+      "hint": "取第19題結果 f(t)=8 sin(πt/12)，考慮整段白天。",
+      "steps": [
+        "將上下限除以8，√2/2≤sin(πt/12)≤√3/2。",
+        "在0≤πt/12≤π內，對應角度區間為[π/4,π/3]及[2π/3,3π/4]。",
+        "乘12/π 得 [3,4]∪[8,9]（小時）。",
+        "自我核對：兩區間均須列出，並保留端點。"
+      ],
+      "mistake": "只找上午區間，忽略正弦函數在π/2兩側對稱。"
+    },
+    "group": {
+      "id": "ceec-gsat-114-B-g18-20",
+      "prompt": "紫外線指數記為 UVI；在本題設定中，1 UVI 對應 100 J/m² 的能量。第18～20題共用此背景。",
+      "assets": [],
+      "rights": {
+        "status": "owned",
+        "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "114數B官方試卷 PDF 第7頁，頁面影像確認；只保留背景數學定義。"
+      }
+    },
+    "rubricReview": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "官方114數B非選參考答案及評分原則 PDF；第19、20題滿分須正確建立關係式且推導至正確結果，部分正確酌給分。此處不複製評分原文、不自動給分。"
+    }
+  },
+  {
+    "id": "ceec-ast-114-甲-q01",
+    "representation": "official_math_reexpression",
+    "rights": {
+      "status": "owned",
+      "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+    },
+    "audit": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "ceec-ast-114-甲 官方 PDF 第2頁；逐項核對條件與最終答案；獨立公式重算。"
+    },
+    "page": 2,
+    "prompt": "正弦圖形 y=sin x 對稱於 x=π/2（如自繪示意）。在 0<θ≤π 中，找出 sin θ=sin(θ+π/5) 的 θ。",
+    "answer": {
+      "kind": "choices",
+      "choices": [
+        2
+      ]
+    },
+    "classification": {
+      "book": "高二（數A）",
+      "chapter": "三角函數",
+      "units": [
+        "正弦對稱",
+        "三角方程式"
+      ],
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "依108課綱學習內容主題配對；年級/類組，不聲稱特定出版社冊次；AI分類。"
+    },
+    "assets": [
+      {
+        "src": "./assets/114-math-jia-q01-sine.svg",
+        "alt": "正弦函數曲線，標記 x=0、π/2、π、3π/2、2π 及對稱軸 x=π/2；自行依函數繪製。",
+        "rights": {
+          "status": "owned",
+          "evidence": "程式依 y=sin x 的數學函數獨立產生向量圖；未複製官方原圖。"
+        }
+      }
+    ],
+    "explanation": {
+      "rights": {
+        "status": "owned",
+        "evidence": "自行推導與編寫，未複製官方或第三方詳解。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "獨立推導，客觀題與官方最終答案一致；非選題與官方參考結果一致，僅提供人工自我核對。"
+      },
+      "concept": "正弦函數對稱",
+      "hint": "兩角相差π/5，不可能是同一個週期位置；可用互補角。",
+      "steps": [
+        "若 sin u=sin v，則 u=v+2kπ 或 u+v=π+2kπ。",
+        "θ 與 θ+π/5 不可能相差2kπ。",
+        "2θ+π/5=π+2kπ，得 θ=2π/5+kπ。",
+        "指定範圍內只有 θ=2π/5。"
+      ],
+      "mistake": "把「正弦值相等」誤認為角度必相等。"
+    },
+    "choiceMode": "single",
+    "options": [
+      "π/5",
+      "2π/5",
+      "3π/5",
+      "4π/5",
+      "π"
+    ]
+  },
+  {
+    "id": "ceec-ast-114-甲-q03",
+    "representation": "official_math_reexpression",
+    "rights": {
+      "status": "owned",
+      "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+    },
+    "audit": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "ceec-ast-114-甲 官方 PDF 第2頁；逐項核對條件與最終答案；獨立公式重算。"
+    },
+    "page": 2,
+    "prompt": "平面上取圓 x²+y²=4 與兩坐標軸的4個交點，再取圓 x²+y²=2 分別與 x−y=0、x+y=0 的4個交點。這8個相異點能決定幾條相異直線？",
+    "answer": {
+      "kind": "choices",
+      "choices": [
+        3
+      ]
+    },
+    "classification": {
+      "book": "高一（共同必修）",
+      "chapter": "坐標幾何",
+      "units": [
+        "圓方程式",
+        "直線共線",
+        "計數"
+      ],
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "依108課綱學習內容主題配對；年級/類組，不聲稱特定出版社冊次；AI分類。"
+    },
+    "assets": [],
+    "explanation": {
+      "rights": {
+        "status": "owned",
+        "evidence": "自行推導與編寫，未複製官方或第三方詳解。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "獨立推導，客觀題與官方最終答案一致；非選題與官方參考結果一致，僅提供人工自我核對。"
+      },
+      "concept": "兩點定一直線與重複計數",
+      "hint": "先列出8點，處理三點共線。",
+      "steps": [
+        "外側4點為(±2,0)、(0,±2)；內側4點為(±1,±1)。",
+        "C(8,2)=28 對點。四條斜邊 x+y=±2、x−y=±2 每條有3點，各被計為3次，故每條多算2次。",
+        "其他直線無三點共線（可由各點斜率逐組核對）。",
+        "28−4×2=20。"
+      ],
+      "mistake": "把一條含三點的直線當三條不同直線。"
+    },
+    "choiceMode": "single",
+    "options": [
+      "12",
+      "16",
+      "20",
+      "24",
+      "28"
+    ]
+  },
+  {
+    "id": "ceec-ast-114-甲-q04",
+    "representation": "official_math_reexpression",
+    "rights": {
+      "status": "owned",
+      "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+    },
+    "audit": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "ceec-ast-114-甲 官方 PDF 第3頁；逐項核對條件與最終答案；獨立公式重算。"
+    },
+    "page": 3,
+    "prompt": "選出以下曲線中，對每一個實數 c 均與直線 x=c 存在交點者。",
+    "answer": {
+      "kind": "choices",
+      "choices": [
+        3,
+        4
+      ]
+    },
+    "classification": {
+      "book": "高三（數甲）",
+      "chapter": "二次曲線",
+      "units": [
+        "橢圓",
+        "雙曲線",
+        "拋物線"
+      ],
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "依108課綱學習內容主題配對；年級/類組，不聲稱特定出版社冊次；AI分類。"
+    },
+    "assets": [],
+    "explanation": {
+      "rights": {
+        "status": "owned",
+        "evidence": "自行推導與編寫，未複製官方或第三方詳解。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "獨立推導，客觀題與官方最終答案一致；非選題與官方參考結果一致，僅提供人工自我核對。"
+      },
+      "concept": "曲線的 x 投影",
+      "hint": "把 x 替換為任意實數 c，再判斷 y 是否有實數解。",
+      "steps": [
+        "(1) 需 |c|≤3，因此不符。",
+        "(2) 需 |c|≥3，不符。",
+        "(3) y²=4(1+c²/9)>0，總有解。",
+        "(4) y=4c²/9 對所有 c 有定義。",
+        "(5) c=4y²/9≥0，負值無解。"
+      ],
+      "mistake": "勿只檢驗 x=0 或單一鉛直線。"
+    },
+    "choiceMode": "multiple",
+    "options": [
+      "x²/9+y²/4=1",
+      "x²/9−y²/4=1",
+      "−x²/9+y²/4=1",
+      "y=4x²/9",
+      "x=4y²/9"
+    ]
+  },
+  {
+    "id": "ceec-ast-114-乙-q01",
+    "representation": "official_math_reexpression",
+    "rights": {
+      "status": "owned",
+      "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+    },
+    "audit": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "ceec-ast-114-乙 官方 PDF 第2頁；逐項核對條件與最終答案；獨立公式重算。"
+    },
+    "page": 2,
+    "prompt": "求 1.5̅ × 5 的值。小數上方橫線表示該位數無限循環。",
+    "answer": {
+      "kind": "choices",
+      "choices": [
+        3
+      ]
+    },
+    "classification": {
+      "book": "高一（共同必修）",
+      "chapter": "數與式",
+      "units": [
+        "循環小數",
+        "有理數"
+      ],
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "依108課綱學習內容主題配對；年級/類組，不聲稱特定出版社冊次；AI分類。"
+    },
+    "assets": [],
+    "explanation": {
+      "rights": {
+        "status": "owned",
+        "evidence": "自行推導與編寫，未複製官方或第三方詳解。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "獨立推導，客觀題與官方最終答案一致；非選題與官方參考結果一致，僅提供人工自我核對。"
+      },
+      "concept": "循環小數轉分數",
+      "hint": "1.5̅ = 1+5/9。",
+      "steps": [
+        "1.5̅=14/9。",
+        "14/9×5=70/9=7+7/9。",
+        "所以結果是7.7̅。"
+      ],
+      "mistake": "把循環小數當有限小數 1.5。"
+    },
+    "choiceMode": "single",
+    "options": [
+      "7.5̅",
+      "7.6̅",
+      "7.7̅",
+      "7.8̅",
+      "7.9̅"
+    ]
+  },
+  {
+    "id": "ceec-ast-114-乙-q02",
+    "representation": "official_math_reexpression",
+    "rights": {
+      "status": "owned",
+      "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+    },
+    "audit": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "ceec-ast-114-乙 官方 PDF 第2頁；逐項核對條件與最終答案；獨立公式重算。"
+    },
+    "page": 2,
+    "prompt": "以下方程式中何者描述一個通過 (1,1) 的圓？",
+    "answer": {
+      "kind": "choices",
+      "choices": [
+        1
+      ]
+    },
+    "classification": {
+      "book": "高一（共同必修）",
+      "chapter": "坐標幾何",
+      "units": [
+        "圓方程式",
+        "代入點坐標"
+      ],
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "依108課綱學習內容主題配對；年級/類組，不聲稱特定出版社冊次；AI分類。"
+    },
+    "assets": [],
+    "explanation": {
+      "rights": {
+        "status": "owned",
+        "evidence": "自行推導與編寫，未複製官方或第三方詳解。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "獨立推導，客觀題與官方最終答案一致；非選題與官方參考結果一致，僅提供人工自我核對。"
+      },
+      "concept": "標準圓方程式",
+      "hint": "先確認圖形是圓，再代入指定點。",
+      "steps": [
+        "(1) 圓心(1,0)、半徑1，代入得1=1。",
+        "(2) 代入為0≠1；(4) 代入為2≠1。",
+        "(3) 為橢圓；(5) 為拋物線，都不是圓。"
+      ],
+      "mistake": "只代點不判斷圖形類別。"
+    },
+    "choiceMode": "single",
+    "options": [
+      "(x−1)²+y²=1",
+      "(x−1)²+(y−1)²=1",
+      "3(x−1)²+y²=1",
+      "x²+y²=1",
+      "x²+3y=4"
+    ]
+  },
+  {
+    "id": "ceec-ast-114-乙-q03",
+    "representation": "official_math_reexpression",
+    "rights": {
+      "status": "owned",
+      "evidence": "獨立重新表述官方原題的數學事實、數值與公式；非逐字複製、未使用第三方詳解或原圖。官方原文另以 PDF 連結查閱。"
+    },
+    "audit": {
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "ceec-ast-114-乙 官方 PDF 第2頁；逐項核對條件與最終答案；獨立公式重算。"
+    },
+    "page": 2,
+    "prompt": "公平六面骰 A 的六面標值為1,2,5,6,7,9；B 為1,3,4,5,6,9。同時投擲，已知 A 的點數較大，求 B=6 的條件機率。下方表格列出比較結果。",
+    "answer": {
+      "kind": "choices",
+      "choices": [
+        2
+      ]
+    },
+    "classification": {
+      "book": "高二（數B）",
+      "chapter": "機率",
+      "units": [
+        "條件機率",
+        "等可能樣本"
+      ],
+      "status": "verified",
+      "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+      "evidence": "依108課綱學習內容主題配對；年級/類組，不聲稱特定出版社冊次；AI分類。"
+    },
+    "assets": [
+      {
+        "src": "./assets/114-math-yi-q03-table.svg",
+        "alt": "兩骰結果比較矩陣，欄 A=1,2,5,6,7,9，列 B=1,3,4,5,6,9；每格標記 A>B、A=B、A<B。",
+        "rights": {
+          "status": "owned",
+          "evidence": "依兩組數字逐格比較生成的自製表，未複製原圖。"
+        }
+      }
+    ],
+    "explanation": {
+      "rights": {
+        "status": "owned",
+        "evidence": "自行推導與編寫，未複製官方或第三方詳解。"
+      },
+      "audit": {
+        "status": "verified",
+        "reviewer": "AI：2026-12-27 官方試卷與答案交叉查核；非人工覆核",
+        "evidence": "獨立推導，客觀題與官方最終答案一致；非選題與官方參考結果一致，僅提供人工自我核對。"
+      },
+      "concept": "條件機率",
+      "hint": "限縮樣本空間至 A>B。",
+      "steps": [
+        "B=1,3,4,5,6,9 對應 A>B 的個數分別為5,4,4,3,2,0，共18。",
+        "B=6 且 A>B 的情況只有 A=7或9，共2。",
+        "條件機率=2/18=1/9。"
+      ],
+      "mistake": "用全部36格當條件機率分母。"
+    },
+    "choiceMode": "single",
+    "options": [
+      "1/6",
+      "1/9",
+      "1/16",
+      "1/18",
+      "1/32"
+    ]
+  }
+]

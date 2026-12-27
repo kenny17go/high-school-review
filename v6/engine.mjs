@@ -26,7 +26,7 @@ export function validateApprovedContent(q,item){
  if(item.group&&(!evidence(item.group.id)||!evidence(item.group.prompt)||!rights(item.group.rights)||!verified(item.group.audit)||!Array.isArray(item.group.assets)||!item.group.assets.every(safeAsset)))throw Error('Group review incomplete: '+q.id);
  const e=item.explanation;
  if(!e||!rights(e.rights)||!verified(e.audit)||!evidence(e.concept)||!evidence(e.hint)||!Array.isArray(e.steps)||!e.steps.length||!e.steps.every(evidence)||!evidence(e.mistake))throw Error('Explanation review incomplete: '+q.id);
- return {...q,contentMode:'inline_verified',rights:item.rights,prompt:item.prompt,options:item.options??null,choiceMode:item.choiceMode??null,assets:item.assets,group:item.group??null,tags:{...item.classification,status:'verified'},explanation:{...e,status:'verified'}};
+ return {...q,contentMode:'inline_verified',representation:item.representation??'unmarked',source:{...q.source,page:item.page??q.source.page},rights:item.rights,prompt:item.prompt,options:item.options??null,choiceMode:item.choiceMode??null,assets:item.assets,group:item.group??null,tags:{...item.classification,status:'verified'},explanation:{...e,status:'verified'}};
 }
 export function buildBank(exams,candidates=[],reviewed=[],approved=[]){
  const all=[],lookup=new Map(),seen=new Set(),approvedMap=new Map();
