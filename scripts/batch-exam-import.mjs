@@ -35,7 +35,7 @@ export function normalizeQuestion(raw,exam={}){
  q.review_flags=unique(asArray(q.review_flags).map(clean).filter(Boolean));
  q.parse_confidence=Number.isFinite(Number(q.parse_confidence))?Number(q.parse_confidence):null;
  q.classification_confidence=Number.isFinite(Number(q.classification_confidence))?Number(q.classification_confidence):null;
- q.answer_match=q.answer_match===false?false:true;
+ q.answer_match=q.answer_match===true?true:q.answer_match===false?false:null;
  q.classification_status='needs_review';
  q.pipeline_stage='staging';
  q.published=false;
@@ -81,6 +81,7 @@ export function validateQuestion(q,groups=new Map()){
   }catch{errors.push('invalid_answer_url');}
  }
  need(q.answer_match!==false,'official_answer_mismatch');
+ if(q.sourceType==='ceec_official'&&q.answer_match!==true&&q.answer_match!==false)warnings.push('official_answer_unverified');
  need(answerShapeOk(q),'invalid_answer_shape');
  if(['single_choice','multiple_choice'].includes(q.questionType)){
   need(Array.isArray(q.options)&&q.options.length>=2,'missing_options');
@@ -170,8 +171,21 @@ export function prepareExamBatch(input){
  return {schema_version:'batch-import-v1',exam,groups:[...groups.values()],questions,review_summary:summary,exception_queue:exceptions.map(q=>({id:q.id,question_number:q.question_number,reasons:q.review_reasons,source_page:q.source_page})),group_exception_queue:groupExceptions.map(g=>({id:g.id,question_numbers:g.question_numbers||[],reasons:g.review_reasons,source_page:g.source_page}))};
 }
 
+function assertOfficialApproval(batch){
+ if(batch.exam?.validation_profile==='v6'){
+  const required=['stem','options','formula','visual','rubric','explanation','classification'];
+  const approvedRights=new Set(['licensed','public_domain','owned','explicit_permission']);
+  const ready=q=>approvedRights.has(q.rights_status)&&Boolean(q.rights_evidence)&&required.every(k=>['verified','not_applicable'].includes(q.audit?.[k]?.status)&&Boolean(q.audit[k].evidence))&&q.audit.stem.status==='verified'&&q.audit.explanation.status==='verified'&&q.audit.classification.status==='verified'&&Boolean(q.book)&&Boolean(q.chapter)&&Boolean(q.primary_unit)&&Array.isArray(q.cross_unit_tags);
+  if(batch.questions.some(q=>!ready(q))||(batch.groups||[]).some(g=>!approvedRights.has(g.rights_status)||!g.rights_evidence))throw Error('V6 audit or rights incomplete');
+ }
+
+ if(batch.questions.some(q=>q.sourceType==='ceec_official'&&q.answer_match!==true))throw Error('Official answer not verified');
+ if(batch.questions.some(q=>['pending','pending_review','metadata_only_pending_rights'].includes(q.rights_status))||(batch.groups||[]).some(g=>['pending','pending_review','metadata_only_pending_rights'].includes(g.rights_status)))throw Error('Rights not cleared');
+}
+
 export function approveBatch(batch,review){
  if(!review?.reviewer||!review?.evidence)throw Error('Reviewer and evidence required');
+ assertOfficialApproval(batch);
  if(batch.review_summary?.exam_errors?.length)throw Error('Blocking exam-level validation errors remain');
  if(batch.questions.some(q=>q.validation?.errors?.length))throw Error('Blocking validation errors remain');
  if((batch.groups||[]).some(g=>g.validation?.errors?.length))throw Error('Blocking group validation errors remain');
@@ -182,6 +196,7 @@ export function approveBatch(batch,review){
 }
 
 export function publishArtifact(batch){
+ assertOfficialApproval(batch);
  if(!batch.review_summary?.ready_for_publish||batch.questions.some(q=>q.classification_status!=='verified'||!q.verified_at))throw Error('Review gate: batch is not verified');
  return {...batch,questions:batch.questions.map(q=>({...q,published:true,pipeline_stage:'publish_artifact'})),review_summary:{...batch.review_summary,published_artifact:true}};
 }

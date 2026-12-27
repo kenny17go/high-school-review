@@ -1,3 +1,10 @@
+## 2026-12-27 V6 Phase 01–03 (IN PROGRESS)
+
+- Created development branch from V5 main; 17 CEEC source sets, 321-row register, 90 V5 objective answers and 9 Phase00.8 sample objective keys matched; 53 manual rubric checks pending. No full question audit or runtime integration yet.
+- Fixed missing answer default and approval/publish gates. Isolated importer and register tests passed. No runtime, deployment or Supabase changes. See docs/v6-phase01-03.md.
+
+---
+
 ## 2026-09-28 古文30篇來源擴充（IN PROGRESS）
 
 ### Current Task / Completed

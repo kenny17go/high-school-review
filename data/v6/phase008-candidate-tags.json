@@ -1,0 +1,207 @@
+[
+  {
+    "year": 111,
+    "variant": "甲",
+    "question_number": 10,
+    "answer": {
+      "cells": [
+        "4",
+        "2"
+      ]
+    },
+    "book_candidate": "高一數學2",
+    "primary_unit_candidate": "排列組合",
+    "subunit_candidates": [
+      "分配問題",
+      "容斥"
+    ],
+    "skill_candidates": [
+      "加法原理",
+      "分配問題",
+      "容斥"
+    ],
+    "source": "Phase 00.8 isolated sample; candidate, not verified"
+  },
+  {
+    "year": 112,
+    "variant": "甲",
+    "question_number": 1,
+    "answer": {
+      "index": 3
+    },
+    "book_candidate": "高二數學3A",
+    "primary_unit_candidate": "平面向量",
+    "subunit_candidates": [
+      "線性組合",
+      "平行"
+    ],
+    "skill_candidates": [
+      "向量長度",
+      "線性組合",
+      "平行"
+    ],
+    "source": "Phase 00.8 isolated sample; candidate, not verified"
+  },
+  {
+    "year": 113,
+    "variant": "甲",
+    "question_number": 1,
+    "answer": {
+      "index": 4
+    },
+    "book_candidate": "高一數學2",
+    "primary_unit_candidate": "三角比",
+    "subunit_candidates": [
+      "直角三角形"
+    ],
+    "skill_candidates": [
+      "正切",
+      "直角三角形"
+    ],
+    "source": "Phase 00.8 isolated sample; candidate, not verified"
+  },
+  {
+    "year": 114,
+    "variant": "甲",
+    "question_number": 4,
+    "answer": {
+      "indices": [
+        2,
+        3
+      ]
+    },
+    "book_candidate": "高三數學甲（冊別待核）",
+    "primary_unit_candidate": "二次曲線",
+    "subunit_candidates": [
+      "雙曲線",
+      "拋物線",
+      "交點"
+    ],
+    "skill_candidates": [
+      "橢圓",
+      "雙曲線",
+      "拋物線",
+      "交點"
+    ],
+    "source": "Phase 00.8 isolated sample; candidate, not verified"
+  },
+  {
+    "year": 115,
+    "variant": "甲",
+    "question_number": 1,
+    "answer": {
+      "index": 3
+    },
+    "book_candidate": "高三數甲／第六冊（俞克斌老師標示；版本待核）",
+    "primary_unit_candidate": "二次曲線",
+    "subunit_candidates": [
+      "雙曲線",
+      "頂點"
+    ],
+    "skill_candidates": [
+      "橢圓",
+      "雙曲線",
+      "頂點"
+    ],
+    "source": "Phase 00.8 isolated sample; candidate, not verified"
+  },
+  {
+    "year": 114,
+    "variant": "乙",
+    "question_number": 1,
+    "answer": {
+      "index": 2
+    },
+    "book_candidate": "第一冊第一章有理數（俞克斌老師分類；版別待核）",
+    "primary_unit_candidate": "數與式",
+    "subunit_candidates": [
+      "有理數"
+    ],
+    "skill_candidates": [
+      "循環小數",
+      "有理數"
+    ],
+    "source": "Phase 00.8 isolated sample; candidate, not verified"
+  },
+  {
+    "year": 114,
+    "variant": "乙",
+    "question_number": 7,
+    "answer": {
+      "indices": [
+        0,
+        1,
+        4
+      ]
+    },
+    "book_candidate": "第四冊第四章矩陣（俞克斌老師分類；版別待核）",
+    "primary_unit_candidate": "矩陣運算",
+    "subunit_candidates": [
+      "交換律",
+      "矩陣平方"
+    ],
+    "skill_candidates": [
+      "矩陣乘法",
+      "交換律",
+      "矩陣平方"
+    ],
+    "source": "Phase 00.8 isolated sample; candidate, not verified"
+  },
+  {
+    "year": 114,
+    "variant": "乙",
+    "question_number": 14,
+    "answer": {
+      "grading": "manual_required"
+    },
+    "book_candidate": "第五冊第二章微分（俞克斌老師分類；版別待核）",
+    "primary_unit_candidate": "微分",
+    "subunit_candidates": [
+      "反曲點",
+      "切線斜率"
+    ],
+    "skill_candidates": [
+      "極值",
+      "反曲點",
+      "切線斜率"
+    ],
+    "source": "Phase 00.8 isolated sample; candidate, not verified"
+  },
+  {
+    "year": 115,
+    "variant": "乙",
+    "question_number": 1,
+    "answer": {
+      "index": 0
+    },
+    "book_candidate": "高二第三冊（候選）",
+    "primary_unit_candidate": "指數與對數",
+    "subunit_candidates": [],
+    "skill_candidates": [
+      "對數律"
+    ],
+    "source": "Phase 00.8 isolated sample; candidate, not verified"
+  },
+  {
+    "year": 115,
+    "variant": "乙",
+    "question_number": 6,
+    "answer": {
+      "index": 1
+    },
+    "book_candidate": "高三數學乙（冊別待核）",
+    "primary_unit_candidate": "積分與微分",
+    "subunit_candidates": [
+      "單調性",
+      "極值",
+      "三次函數圖形"
+    ],
+    "skill_candidates": [
+      "定積分",
+      "單調性",
+      "極值",
+      "三次函數圖形"
+    ],
+    "source": "Phase 00.8 isolated sample; candidate, not verified"
+  }
+]
